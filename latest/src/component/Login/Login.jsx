@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import './Home.css'
+import './Login.css'
 import logo from '../../assets/image/logo.jpeg'
 import watch from '../../assets/image/clock.jpeg'
 
